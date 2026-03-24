@@ -26,8 +26,8 @@
 
 <p>
   <picture>
-    <source srcset="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/banner-ticker.svg" type="image/svg+xml">
-    <img src="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/banner-ticker.png" alt="Scrolling banner: Campaign Intelligence, Voter Engagement, Election Data, AI Optimization, Civic Infrastructure" width="100%" />
+    <source srcset="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/divider-scarlet.svg" type="image/svg+xml">
+    <img src="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/divider-scarlet.png" alt="Scarlet animated divider" width="100%" />
   </picture>
 </p>
 
@@ -85,8 +85,8 @@
 
 <p>
   <picture>
-    <source srcset="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/divider-scarlet.svg" type="image/svg+xml">
-    <img src="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/divider-scarlet.png" alt="Scarlet animated divider" width="100%" />
+    <source srcset="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/divider-browns.svg" type="image/svg+xml">
+    <img src="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/divider-browns.png" alt="Cleveland Browns inspired divider" width="100%" />
   </picture>
 </p>
 
@@ -135,27 +135,10 @@
   </ul>
 </div>
 
-<p align="center">
-  <picture>
-    <source srcset="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/block-o.svg" type="image/svg+xml">
-    <img src="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/block-o.png" alt="Ohio State Block O" width="48" height="48" />
-  </picture>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <picture>
-    <source srcset="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/guardians-c.svg" type="image/svg+xml">
-    <img src="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/guardians-c.png" alt="Cleveland Guardians Winged G" width="48" height="48" />
-  </picture>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <picture>
-    <source srcset="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/brownie-elf.svg" type="image/svg+xml">
-    <img src="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/brownie-elf.png" alt="Cleveland Browns Brownie the Elf" width="48" height="48" />
-  </picture>
-</p>
-
 <p>
   <picture>
-    <source srcset="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/divider-browns.svg" type="image/svg+xml">
-    <img src="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/divider-browns.png" alt="Cleveland Browns inspired divider" width="100%" />
+    <source srcset="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/divider-guardians-ops.svg" type="image/svg+xml">
+    <img src="https://raw.githubusercontent.com/jreakin/jreakin/main/profile/assets/divider-guardians-ops.png" alt="Guardians inspired divider" width="100%" />
   </picture>
 </p>
 
