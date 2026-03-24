@@ -3,6 +3,12 @@
   <desc id="headline-desc">Animated headline cycling roles with Ohio State, Cleveland Guardians, and Cleveland Browns colors.</desc>
   <style>
     .headline-text { font-family: 'Courier New', monospace; font-size: 20px; letter-spacing: 1.5px; font-weight: 700; }
+    @media (prefers-reduced-motion: reduce) {
+      animate, animateTransform, animateMotion, set {
+        dur: 0.001s !important;
+        repeatCount: 1 !important;
+      }
+    }
   </style>
   <text class="headline-text" x="600" y="36" text-anchor="middle" fill="#BB0000" opacity="0">
     Political Tech Builder
